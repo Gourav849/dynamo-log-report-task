@@ -1,0 +1,5 @@
+[labels]
+category = ["data_processing_and_etl"]
+subcategory = ["text_processing"]
+task_objective = ["parse_logs", "summarize_data"]
+artifact_type = ["text_or_log_file", "generated_output_artifact"]
